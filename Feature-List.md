@@ -31,11 +31,18 @@
   * View drinks.
  
 ## Ratings
-* For rating a post, logged in users can do the following
+* For rating a post, logged in users can do the following:
   * Create a rating for a drink.
   * Edit their rating for a drink.
 * All users can view reviews on a drink.
 * All users can view the average rating for a drink.
+
+## Drink Page
+* Any user can access the page for a specific drink:
+  * View most recent drink reviews.
+  * Be able to click on a username to be redirected to their profile page.
+* When logged in, user will be able to:
+  * Make a review and rating for a drink.
 
 ## Review feed (home page)
 * When logged in, user will be able to:
@@ -43,4 +50,9 @@
   * Make a review for a drink.
 * When not logged in, user will be able to:
   * View most recent drink reviews.
+
+## Search (home page)
+* Any user can do the following:
+  * Make a search for a specific drink.
+  * Have that drink show up as a viewable page and view all reviews and ratings.
 
