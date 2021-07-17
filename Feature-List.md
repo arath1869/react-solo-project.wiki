@@ -33,7 +33,7 @@
 ## Ratings
 * For rating a post, logged in users can do the following
   * Create a rating for a drink.
-  * Edit their rating for a drink (delete).
+  * Edit their rating for a drink.
 * All users can view reviews on a drink.
 * All users can view the average rating for a drink.
 
