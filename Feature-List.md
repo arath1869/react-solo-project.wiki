@@ -28,7 +28,7 @@
   * Can view reviews and view drink pages as well as user profiles.
 * All users can
   * View other users review(s).
-  * View drink pages.
+  * View drinks.
  
 ## Ratings
 * For rating a post, logged in users can do the following
