@@ -22,7 +22,7 @@
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
-*`userId `references `Users` table
+*`userId `references `Users` table/n
 *`drinkId `references `Drinks` table
 
 ***
