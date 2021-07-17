@@ -16,7 +16,7 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | rating | integer |  not null|
-| content | string |  not null|
+| comment | string |  not null|
 | userId | integer |  not null, FK|
 | drinkId | integer |  not null, FK|
 | createdAt| datetime| not null|
