@@ -32,6 +32,7 @@
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
 | title | string |  not null |
+| imageURL | string |  not null |
 | reviewId | integer |  not null, FK|
 | userId | integer |  not null, FK|
 | createdAt| datetime| not null|
