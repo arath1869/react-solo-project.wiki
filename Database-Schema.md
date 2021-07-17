@@ -27,7 +27,7 @@
 *`drinkId `references `Drinks` table
 
 ***
-## Likes
+## Drinks
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
